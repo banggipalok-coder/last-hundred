@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the last-$100 entry and copy it to the output directory.
+"""Validate and print the last-$100 entry, copying entry.txt to output.
 
 Standard library only, no network, and no randomness or timestamps, so
 every run produces byte-identical output.
@@ -14,8 +14,8 @@ from pathlib import Path
 
 LINE = (
     "I'd pay $35 to keep my phone number, spend $45 on rice, eggs, and "
-    "soap, and take a $20 bus to my sister's couch—because pride is "
-    "expensive, and being reachable is how help finds you."
+    "soap, and take a $20 bus to my sister's couch \u2014 because pride is "
+    "expensive, and being reachable is how help finds you first."
 )
 
 
